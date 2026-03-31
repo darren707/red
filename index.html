@@ -1,0 +1,1154 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>紅磚學園暨母親感謝祭 · UGC 行銷企劃提案 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;700;900&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --brick: #8B2E1A;
+      --brick-mid: #A8402A;
+      --brick-light: #C4614A;
+      --gold: #C9A84C;
+      --gold-light: #E2C47A;
+      --cream: #F7F0E6;
+      --cream-dark: #EDE4D6;
+      --dark: #2A1A14;
+      --dark-mid: #3D2418;
+      --dark-light: #5A3828;
+      --text-light: #F5EDE0;
+      --text-mid: #C8B89A;
+      --text-muted: #8A7060;
+    }
+
+    body {
+      font-family: 'Noto Sans TC', sans-serif;
+      background: var(--cream);
+      color: var(--dark);
+      line-height: 1.7;
+    }
+
+    /* ── Typography ── */
+    .display-heading {
+      font-family: 'Noto Serif TC', serif;
+      font-weight: 900;
+      line-height: 1.15;
+      letter-spacing: -0.01em;
+    }
+    .serif-accent {
+      font-family: 'Noto Serif TC', serif;
+      font-style: italic;
+    }
+    .section-label {
+      font-family: 'Noto Sans TC', sans-serif;
+      font-size: 0.62rem;
+      font-weight: 300;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+    .gold-rule {
+      height: 1px;
+      background: linear-gradient(to right, var(--gold), transparent);
+      margin: 1.5rem 0;
+    }
+
+    /* ── Layout ── */
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+    section { padding: 5rem 0; }
+
+    /* ── Fade-in ── */
+    .fade-in { opacity: 0; transform: translateY(20px); transition: opacity 0.7s ease, transform 0.7s ease; }
+    .fade-in.visible { opacity: 1; transform: translateY(0); }
+
+    /* ── Card hover ── */
+    .card-hover { transition: transform 0.25s ease, box-shadow 0.25s ease; }
+    .card-hover:hover { transform: translateY(-3px); box-shadow: 0 12px 40px rgba(0,0,0,0.12); }
+
+    /* ── Grid helpers ── */
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+    @media (max-width: 900px) {
+      .grid-3 { grid-template-columns: 1fr; }
+      .grid-4 { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 640px) {
+      .grid-2 { grid-template-columns: 1fr; }
+      .grid-4 { grid-template-columns: 1fr; }
+      .container { padding: 0 1rem; }
+      section { padding: 3rem 0; }
+    }
+
+    /* ── Tag ── */
+    .tag {
+      display: inline-block;
+      padding: 0.2rem 0.75rem;
+      border-radius: 2px;
+      font-size: 0.75rem;
+      font-family: 'Noto Sans TC', sans-serif;
+      background: var(--brick);
+      color: var(--text-light);
+    }
+
+    /* ── Bullet list ── */
+    .bullet-list { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; }
+    .bullet-list li { display: flex; gap: 0.5rem; align-items: flex-start; }
+    .bullet-list li::before { content: '›'; color: var(--gold); flex-shrink: 0; margin-top: 0.1rem; }
+
+    /* ── Dot list ── */
+    .dot-list { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; }
+    .dot-list li { display: flex; gap: 0.5rem; align-items: flex-start; }
+    .dot-list li::before { content: '·'; color: var(--gold); flex-shrink: 0; }
+
+    /* ─────────────────────────────────────────
+       HERO
+    ───────────────────────────────────────── */
+    #hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      overflow: hidden;
+      background-image: url('https://d2xsxph8kpxj0f.cloudfront.net/310519663384946978/H6Geg6JnoRrB7ZyjtnRUvZ/redbrick_hero_bg-CxS7yLcqGk6i6X3Fdz63fu.webp');
+      background-size: cover;
+      background-position: center;
+      padding: 0;
+    }
+    #hero .overlay {
+      position: absolute; inset: 0;
+      background: linear-gradient(to bottom, rgba(0,0,0,0.2) 0%, rgba(0,0,0,0.55) 50%, rgba(0,0,0,0.88) 100%);
+    }
+    #hero .nav {
+      position: absolute; top: 0; left: 0; right: 0;
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 1.5rem 2rem; z-index: 10;
+    }
+    #hero .nav-logo { display: flex; align-items: center; gap: 0.75rem; }
+    #hero .nav-logo-box {
+      width: 2rem; height: 2rem; border-radius: 2px;
+      background: var(--brick); display: flex; align-items: center; justify-content: center;
+    }
+    #hero .nav-logo-box span {
+      font-family: 'Noto Serif TC', serif; font-weight: 900; font-size: 0.7rem; color: var(--text-light);
+    }
+    #hero .nav-title {
+      font-family: 'Noto Sans TC', sans-serif; font-weight: 300;
+      letter-spacing: 0.15em; font-size: 0.75rem; color: rgba(245,237,224,0.85);
+    }
+    #hero .nav-year {
+      font-family: 'Noto Sans TC', sans-serif; font-weight: 300;
+      letter-spacing: 0.2em; font-size: 0.65rem; color: var(--gold-light);
+    }
+    #hero .hero-content {
+      position: relative; z-index: 10;
+      padding: 8rem 2rem 5rem;
+      max-width: 1200px; margin: 0 auto; width: 100%;
+    }
+    #hero h1 {
+      font-size: clamp(2.8rem, 6vw, 5rem);
+      color: var(--text-light);
+      text-shadow: 0 2px 20px rgba(0,0,0,0.4);
+      margin: 1.5rem 0;
+    }
+    #hero h1 .accent { color: var(--gold-light); font-style: italic; }
+    #hero .hero-desc {
+      color: rgba(245,237,224,0.88); font-weight: 300;
+      font-size: 1.05rem; line-height: 1.9; max-width: 520px;
+      margin-bottom: 2.5rem;
+    }
+    #hero .hero-meta { display: flex; gap: 2.5rem; flex-wrap: wrap; }
+    #hero .hero-meta-item { display: flex; flex-direction: column; gap: 0.25rem; }
+    #hero .hero-meta-item .label { font-size: 0.62rem; letter-spacing: 0.2em; color: var(--gold); font-weight: 300; }
+    #hero .hero-meta-item .value { font-family: 'Noto Serif TC', serif; font-weight: 700; font-size: 1rem; color: var(--text-light); }
+    #hero .scroll-hint {
+      position: absolute; bottom: 2rem; left: 50%; transform: translateX(-50%);
+      display: flex; flex-direction: column; align-items: center; gap: 0.5rem; z-index: 10;
+    }
+    #hero .scroll-hint span { font-size: 0.6rem; letter-spacing: 0.25em; color: var(--gold); font-weight: 300; }
+    #hero .scroll-line { width: 1px; height: 2.5rem; background: linear-gradient(to bottom, var(--gold), transparent); }
+
+    /* ─────────────────────────────────────────
+       BRAND CONTEXT
+    ───────────────────────────────────────── */
+    #brand { background: var(--dark); }
+    #brand h2 { color: var(--text-light); font-size: clamp(1.8rem, 3.5vw, 2.8rem); margin: 1rem 0 1.5rem; }
+    #brand h2 span { color: var(--gold-light); }
+    #brand .brand-desc { color: rgba(200,184,154,0.85); font-weight: 300; line-height: 1.9; font-size: 0.95rem; }
+    #brand .brand-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+    @media (max-width: 768px) { #brand .brand-layout { grid-template-columns: 1fr; gap: 2rem; } }
+    #brand .advantage-card {
+      background: #3D2418; border: 1px solid #5A3828;
+      border-radius: 2px; padding: 1.25rem;
+    }
+    #brand .advantage-card .icon { font-size: 1.5rem; margin-bottom: 0.75rem; }
+    #brand .advantage-card h4 { font-family: 'Noto Serif TC', serif; font-weight: 700; font-size: 0.9rem; color: var(--text-light); margin-bottom: 0.4rem; }
+    #brand .advantage-card p { font-size: 0.78rem; color: rgba(138,112,96,1); font-weight: 300; line-height: 1.7; }
+
+    /* ─────────────────────────────────────────
+       BIG IDEA
+    ───────────────────────────────────────── */
+    #bigidea {
+      background: var(--brick);
+      position: relative; overflow: hidden;
+      padding: 7rem 0;
+    }
+    #bigidea::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: repeating-linear-gradient(0deg, transparent, transparent 28px, rgba(0,0,0,0.04) 28px, rgba(0,0,0,0.04) 30px),
+                  repeating-linear-gradient(90deg, transparent, transparent 60px, rgba(0,0,0,0.03) 60px, rgba(0,0,0,0.03) 62px);
+    }
+    #bigidea .inner { position: relative; z-index: 1; text-align: center; max-width: 700px; margin: 0 auto; }
+    #bigidea h2 { font-size: clamp(2rem, 5vw, 4rem); color: var(--text-light); margin: 1.5rem 0 1rem; }
+    #bigidea .tagline { font-family: 'Noto Serif TC', serif; font-style: italic; font-size: clamp(1.1rem, 2.5vw, 1.6rem); color: var(--gold-light); line-height: 1.7; }
+    #bigidea .bigidea-desc { color: rgba(245,237,224,0.82); font-weight: 300; line-height: 1.9; font-size: 0.95rem; margin-top: 1.5rem; }
+    #bigidea .gold-rule { max-width: 200px; margin: 1.5rem auto; }
+
+    /* ─────────────────────────────────────────
+       5月活動
+    ───────────────────────────────────────── */
+    #may { background: var(--cream); }
+    #may h2 { font-size: clamp(2rem, 4vw, 3.2rem); color: var(--brick); margin: 0.5rem 0 0.25rem; }
+    #may .sub { font-family: 'Noto Serif TC', serif; font-style: italic; font-size: 1.2rem; color: #8B6040; }
+    #may .eligibility {
+      background: var(--dark-mid); border: 1px solid var(--brick-light);
+      border-radius: 2px; padding: 1.5rem; margin: 2rem 0;
+      display: flex; gap: 2rem; flex-wrap: wrap; align-items: flex-start;
+    }
+    #may .eligibility .elig-left { flex-shrink: 0; }
+    #may .eligibility .elig-left p:first-child { margin-bottom: 0.25rem; }
+    #may .eligibility .elig-left .title { font-family: 'Noto Serif TC', serif; font-weight: 700; font-size: 1rem; color: var(--text-light); }
+    #may .elig-items { display: flex; gap: 1.5rem; flex-wrap: wrap; }
+    #may .elig-item { display: flex; gap: 0.75rem; align-items: flex-start; }
+    #may .elig-item .emoji { font-size: 1.5rem; }
+    #may .elig-item .elig-name { font-weight: 600; font-size: 0.88rem; color: var(--text-light); }
+    #may .elig-item .elig-desc { font-weight: 300; font-size: 0.78rem; color: var(--text-mid); margin-top: 2px; }
+    #may .divider { width: 1px; background: rgba(90,56,40,0.8); align-self: stretch; }
+    @media (max-width: 640px) { #may .divider { display: none; } }
+
+    #may .reward-card { background: var(--cream-dark); border-radius: 2px; padding: 1.5rem; }
+    #may .reward-card.gold-border { background: var(--dark-mid); border: 1px solid var(--gold); }
+    #may .reward-card .reward-label { margin-bottom: 0.5rem; }
+    #may .reward-card h4 { font-family: 'Noto Serif TC', serif; font-weight: 700; font-size: 1rem; color: var(--dark); margin-bottom: 0.5rem; }
+    #may .reward-card.gold-border h4 { color: var(--gold-light); }
+    #may .reward-card p { font-weight: 300; line-height: 1.8; font-size: 0.82rem; color: #5A3828; }
+    #may .reward-card.gold-border p { color: var(--text-mid); }
+    #may .reward-card.cream-border { background: var(--cream-dark); border-left: 3px solid var(--gold); }
+    #may .reward-card.cream-border h4 { color: var(--dark); }
+
+    #may .ugc-card { background: white; border: 1px solid #DDD4C4; box-shadow: 0 4px 24px rgba(0,0,0,0.06); border-radius: 2px; padding: 2rem; }
+    #may .ugc-task-item { display: flex; gap: 0.75rem; align-items: flex-start; padding: 0.75rem; background: var(--cream); border-radius: 2px; margin-bottom: 0.5rem; }
+    #may .ugc-task-item .icon { font-size: 1.2rem; flex-shrink: 0; margin-top: 0.1rem; }
+    #may .ugc-task-item .task-title { font-family: 'Noto Serif TC', serif; font-weight: 700; font-size: 0.88rem; color: var(--brick); }
+    #may .ugc-task-item .task-desc { font-weight: 300; font-size: 0.8rem; color: var(--text-muted); line-height: 1.6; margin-top: 2px; }
+    #may .tags { display: flex; gap: 0.5rem; flex-wrap: wrap; margin: 1rem 0 1.5rem; }
+    #may .koc-item { display: flex; gap: 0.75rem; align-items: flex-start; margin-bottom: 0.5rem; }
+    #may .koc-num { width: 1.25rem; height: 1.25rem; border-radius: 50%; background: var(--gold); color: var(--dark); font-size: 0.65rem; font-weight: 700; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 0.15rem; }
+    #may .koc-text { font-weight: 300; font-size: 0.88rem; color: #5A3828; line-height: 1.7; }
+    #may .may-layout { display: grid; grid-template-columns: 1fr 2fr; gap: 2rem; }
+    @media (max-width: 900px) { #may .may-layout { grid-template-columns: 1fr; } }
+
+    /* ─────────────────────────────────────────
+       業主準備清單
+    ───────────────────────────────────────── */
+    #checklist { background: var(--dark); }
+    #checklist h2 { color: var(--text-light); font-size: clamp(1.8rem, 3.5vw, 2.8rem); margin: 1rem 0 2.5rem; }
+    #checklist .check-card { background: #3D2418; border: 1px solid #5A3828; border-radius: 2px; padding: 1.5rem; }
+    #checklist .check-card .cat-label { margin-bottom: 1rem; }
+    #checklist .check-card .dot-list li { font-size: 0.82rem; color: rgba(200,184,154,0.9); font-weight: 300; line-height: 1.7; }
+    #checklist .check-card .dot-list li::before { color: var(--gold); }
+    #checklist .warning-box {
+      background: var(--brick); border: 1px solid var(--gold);
+      border-radius: 2px; padding: 1.5rem; margin-top: 2.5rem;
+      display: flex; gap: 1rem; align-items: flex-start;
+    }
+    #checklist .warning-box .warn-icon { font-size: 1.5rem; flex-shrink: 0; }
+    #checklist .warning-box .warn-title { font-family: 'Noto Serif TC', serif; font-weight: 700; font-size: 0.95rem; color: var(--text-light); margin-bottom: 0.4rem; }
+    #checklist .warning-box .warn-desc { font-weight: 300; font-size: 0.85rem; color: rgba(245,237,224,0.82); line-height: 1.7; }
+
+    /* ─────────────────────────────────────────
+       6月活動
+    ───────────────────────────────────────── */
+    #june { background: var(--cream-dark); }
+    #june h2 { font-size: clamp(2rem, 4vw, 3.2rem); color: var(--brick); margin: 0.5rem 0 0.25rem; }
+    #june .sub { font-family: 'Noto Serif TC', serif; font-style: italic; font-size: 1.2rem; color: #8B6040; }
+    #june .june-layout { display: grid; grid-template-columns: 1fr 2fr; gap: 2rem; }
+    @media (max-width: 900px) { #june .june-layout { grid-template-columns: 1fr; } }
+    #june .info-card { background: var(--cream); border-left: 3px solid var(--gold); border-radius: 2px; padding: 2rem; height: 100%; }
+    #june .info-card ul { list-style: none; line-height: 2; font-size: 0.95rem; color: var(--dark); margin-bottom: 1.5rem; }
+    #june .info-card p { font-weight: 300; font-size: 0.88rem; color: var(--text-muted); line-height: 1.8; }
+    #june .ugc-card { background: white; border: 1px solid #DDD4C4; box-shadow: 0 4px 24px rgba(0,0,0,0.06); border-radius: 2px; padding: 2rem; margin-bottom: 1.5rem; }
+    #june .tags { display: flex; gap: 0.5rem; flex-wrap: wrap; margin: 1rem 0; }
+    #june .koc-item { display: flex; gap: 0.75rem; align-items: flex-start; margin-bottom: 0.5rem; }
+    #june .koc-num { width: 1.25rem; height: 1.25rem; border-radius: 50%; background: var(--gold); color: var(--dark); font-size: 0.65rem; font-weight: 700; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 0.15rem; }
+    #june .koc-text { font-weight: 300; font-size: 0.88rem; color: #5A3828; line-height: 1.7; }
+
+    /* ─────────────────────────────────────────
+       雙重獎勵機制
+    ───────────────────────────────────────── */
+    #rewards { background: var(--dark); }
+    #rewards h2 { color: var(--text-light); font-size: clamp(1.8rem, 3.5vw, 2.8rem); margin: 1rem 0 0.5rem; text-align: center; }
+    #rewards .rewards-sub { text-align: center; color: rgba(138,112,96,1); font-weight: 300; font-size: 0.9rem; margin-bottom: 3rem; }
+    #rewards .reward-box { background: #3D2418; border: 1px solid var(--brick); border-radius: 2px; padding: 2rem; position: relative; overflow: hidden; }
+    #rewards .reward-box.highlight { background: var(--brick-mid); border-color: var(--gold); }
+    #rewards .reward-box .icon-box { width: 2.5rem; height: 2.5rem; border-radius: 2px; display: flex; align-items: center; justify-content: center; font-size: 1.2rem; margin-bottom: 1.25rem; background: var(--brick); }
+    #rewards .reward-box.highlight .icon-box { background: var(--gold); }
+    #rewards .reward-box h3 { font-family: 'Noto Serif TC', serif; font-weight: 700; font-size: 1.2rem; color: var(--text-light); margin: 0.75rem 0 1rem; }
+    #rewards .reward-box p { font-weight: 300; font-size: 0.88rem; color: var(--text-mid); line-height: 1.8; }
+    #rewards .reward-box p strong { color: var(--gold-light); }
+    #rewards .reward-box .purpose { font-size: 0.78rem; color: rgba(138,112,96,0.8); font-weight: 300; margin-top: 1rem; }
+
+    /* ─────────────────────────────────────────
+       榮譽校友卡
+    ───────────────────────────────────────── */
+    #card-section { background: var(--cream); }
+    #card-section h2 { font-size: clamp(1.8rem, 3.5vw, 2.8rem); color: var(--brick); margin: 1rem 0 0.5rem; text-align: center; }
+    #card-section .card-sub { text-align: center; font-weight: 300; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 3rem; }
+    #card-section .card-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; max-width: 800px; margin: 0 auto 2.5rem; }
+    @media (max-width: 640px) { #card-section .card-layout { grid-template-columns: 1fr; } }
+    #card-section .card-img { width: 100%; border-radius: 4px; box-shadow: 0 20px 60px rgba(0,0,0,0.15); display: block; }
+    #card-section .card-caption { text-align: center; margin-top: 0.75rem; font-size: 0.78rem; color: var(--text-muted); letter-spacing: 0.1em; font-weight: 300; }
+    #card-section .privilege-box { background: var(--dark-mid); border: 1px solid var(--gold); border-radius: 2px; padding: 1.25rem; margin-top: 1rem; }
+    #card-section .privilege-box .priv-title { margin-bottom: 0.75rem; }
+    #card-section .privilege-list { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; }
+    #card-section .privilege-list li { display: flex; gap: 0.75rem; align-items: center; font-size: 0.88rem; color: rgba(245,237,224,0.9); font-weight: 300; }
+    #card-section .lottery-section { margin-top: 1rem; padding-top: 1rem; border-top: 1px solid rgba(90,56,40,0.5); }
+    #card-section .lottery-option { background: var(--dark); border-radius: 2px; padding: 0.75rem; margin-top: 0.5rem; }
+    #card-section .lottery-option .opt-label { font-weight: 700; font-size: 0.78rem; color: var(--gold); margin-bottom: 0.25rem; font-family: 'Noto Sans TC', sans-serif; }
+    #card-section .lottery-option .opt-desc { font-weight: 300; font-size: 0.75rem; color: var(--text-mid); line-height: 1.6; }
+    #card-section .recommend-box { background: var(--brick); border: 1px solid rgba(201,168,76,0.5); border-radius: 2px; padding: 0.75rem; margin-top: 0.5rem; }
+    #card-section .recommend-box .rec-title { font-family: 'Noto Serif TC', serif; font-weight: 700; font-size: 0.75rem; color: var(--gold-light); margin-bottom: 0.25rem; }
+    #card-section .recommend-box .rec-desc { font-weight: 300; font-size: 0.73rem; color: rgba(245,237,224,0.82); line-height: 1.6; }
+    #card-section .card-features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; max-width: 800px; margin: 0 auto; }
+    @media (max-width: 640px) { #card-section .card-features { grid-template-columns: 1fr; } }
+    #card-section .feature-item { background: var(--cream-dark); border: 1px solid #DDD4C4; border-radius: 2px; padding: 1.25rem; text-align: center; }
+    #card-section .feature-item .f-icon { font-size: 1.5rem; margin-bottom: 0.5rem; }
+    #card-section .feature-item h4 { font-family: 'Noto Serif TC', serif; font-weight: 700; font-size: 0.88rem; color: var(--brick); margin-bottom: 0.4rem; }
+    #card-section .feature-item p { font-size: 0.78rem; color: var(--text-muted); line-height: 1.7; font-weight: 300; }
+
+    /* ─────────────────────────────────────────
+       行銷策略
+    ───────────────────────────────────────── */
+    #marketing { background: var(--cream-dark); }
+    #marketing h2 { font-size: clamp(1.8rem, 3.5vw, 2.8rem); color: var(--brick); margin: 1rem 0 2.5rem; }
+    #marketing .mkt-card { background: white; border: 1px solid #DDD4C4; box-shadow: 0 4px 24px rgba(0,0,0,0.05); border-radius: 2px; padding: 2rem; }
+    #marketing .mkt-card .num { font-family: 'Noto Serif TC', serif; font-weight: 900; font-size: 2.5rem; color: #DDD4C4; line-height: 1; }
+    #marketing .mkt-card h3 { font-family: 'Noto Serif TC', serif; font-weight: 700; font-size: 1.1rem; color: var(--brick); margin: 0.25rem 0 0.5rem; }
+    #marketing .mkt-card .platform { display: inline-block; padding: 0.2rem 0.75rem; border-radius: 2px; font-size: 0.72rem; font-family: 'Noto Sans TC', sans-serif; color: var(--text-light); margin-bottom: 1rem; }
+    #marketing .mkt-card .bullet-list li { font-size: 0.85rem; color: #5A3828; font-weight: 300; line-height: 1.7; }
+
+    /* ─────────────────────────────────────────
+       Threads 腳本
+    ───────────────────────────────────────── */
+    #threads { background: var(--cream); }
+    #threads h2 { font-size: clamp(1.8rem, 3.5vw, 2.8rem); color: var(--brick); margin: 1rem 0 0.5rem; }
+    #threads .threads-desc { font-weight: 300; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 3rem; }
+    #threads .month-badge { display: inline-flex; align-items: center; padding: 0.6rem 1.25rem; border-radius: 2px; margin-bottom: 1.25rem; }
+    #threads .month-badge span { font-size: 0.65rem; letter-spacing: 0.2em; font-weight: 300; color: var(--gold-light); }
+    #threads .post-card { background: white; border: 1px solid #DDD4C4; box-shadow: 0 4px 24px rgba(0,0,0,0.05); border-radius: 2px; padding: 1.5rem; margin-bottom: 1.25rem; }
+    #threads .post-header { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem; }
+    #threads .post-avatar { font-size: 1.5rem; }
+    #threads .post-name { font-weight: 700; font-size: 0.82rem; color: var(--dark); }
+    #threads .post-type { font-size: 0.62rem; letter-spacing: 0.15em; color: var(--gold); font-weight: 300; text-transform: uppercase; }
+    #threads .post-content { font-weight: 300; font-size: 0.88rem; color: #4A3428; line-height: 1.85; margin-bottom: 0.75rem; white-space: pre-line; }
+    #threads .post-tags { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 0.75rem; }
+    #threads .post-note { display: flex; gap: 0.5rem; align-items: flex-start; padding-top: 0.75rem; border-top: 1px solid #EDE4D6; font-size: 0.78rem; color: var(--text-muted); font-weight: 300; line-height: 1.6; }
+    #threads .post-note::before { content: '›'; color: var(--gold); flex-shrink: 0; }
+    #threads .photo-placeholder { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-bottom: 1rem; }
+    #threads .photo-box { background: var(--cream-dark); border: 1px dashed #C4B49A; border-radius: 2px; height: 90px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.25rem; }
+    #threads .photo-box .p-icon { font-size: 1.4rem; }
+    #threads .photo-box .p-label { font-size: 0.65rem; color: var(--text-muted); font-weight: 300; text-align: center; line-height: 1.4; }
+    #threads .threads-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; }
+    @media (max-width: 768px) { #threads .threads-layout { grid-template-columns: 1fr; } }
+    #threads .principle-box { background: var(--brick); border: 1px solid var(--gold); border-radius: 2px; padding: 1.5rem; margin-top: 2.5rem; display: flex; gap: 1rem; align-items: flex-start; }
+    #threads .principle-box .p-icon { font-size: 1.5rem; flex-shrink: 0; }
+    #threads .principle-box .p-title { font-family: 'Noto Serif TC', serif; font-weight: 700; font-size: 0.95rem; color: var(--text-light); margin-bottom: 0.5rem; }
+    #threads .principle-box .dot-list li { font-size: 0.85rem; color: rgba(245,237,224,0.82); font-weight: 300; line-height: 1.7; }
+    #threads .principle-box .dot-list li::before { color: var(--gold-light); }
+
+    /* ─────────────────────────────────────────
+       Timeline
+    ───────────────────────────────────────── */
+    #timeline { background: var(--dark); }
+    #timeline h2 { color: var(--text-light); font-size: clamp(1.8rem, 3.5vw, 2.8rem); margin: 1rem 0 3rem; text-align: center; }
+    #timeline .tl-wrap { max-width: 700px; margin: 0 auto; }
+    #timeline .tl-item { display: flex; gap: 1.5rem; margin-bottom: 2rem; }
+    #timeline .tl-item:last-child { margin-bottom: 0; }
+    #timeline .tl-left { display: flex; flex-direction: column; align-items: center; }
+    #timeline .tl-dot { width: 3.5rem; height: 3.5rem; border-radius: 2px; display: flex; flex-direction: column; align-items: center; justify-content: center; flex-shrink: 0; background: var(--brick); }
+    #timeline .tl-dot.highlight { background: var(--gold); }
+    #timeline .tl-dot .tl-month { font-family: 'Noto Serif TC', serif; font-weight: 900; font-size: 0.9rem; color: var(--text-light); line-height: 1; }
+    #timeline .tl-dot.highlight .tl-month { color: var(--dark); }
+    #timeline .tl-dot .tl-sub { font-size: 0.6rem; font-weight: 300; color: var(--gold-light); margin-top: 2px; }
+    #timeline .tl-dot.highlight .tl-sub { color: var(--dark-mid); }
+    #timeline .tl-line { width: 1px; flex: 1; background: #5A3828; min-height: 1.5rem; margin-top: 4px; }
+    #timeline .tl-content { padding-bottom: 1.5rem; }
+    #timeline .tl-content h4 { font-family: 'Noto Serif TC', serif; font-weight: 700; font-size: 1rem; color: var(--text-light); margin-bottom: 0.5rem; }
+    #timeline .tl-content .dot-list li { font-size: 0.85rem; color: rgba(138,112,96,0.9); font-weight: 300; line-height: 1.7; }
+    #timeline .tl-content .dot-list li::before { color: var(--gold); }
+
+    /* ─────────────────────────────────────────
+       FOOTER
+    ───────────────────────────────────────── */
+    footer { background: #1A100C; border-top: 1px solid #3D2418; padding: 3rem 0; text-align: center; }
+    footer .footer-logo { width: 2.5rem; height: 2.5rem; border-radius: 2px; background: var(--brick); display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem; }
+    footer .footer-logo span { font-family: 'Noto Serif TC', serif; font-weight: 900; font-size: 1rem; color: var(--text-light); }
+    footer .footer-brand { font-family: 'Noto Serif TC', serif; font-weight: 700; font-size: 0.9rem; color: var(--gold); margin-bottom: 0.5rem; }
+    footer .footer-sub { font-size: 0.75rem; color: var(--text-muted); font-weight: 300; letter-spacing: 0.1em; }
+    footer .gold-rule { max-width: 200px; margin: 1.5rem auto; }
+    footer .footer-addr { font-size: 0.7rem; color: #5A3828; font-weight: 300; margin-top: 1rem; }
+  </style>
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════
+       HERO
+  ═══════════════════════════════════════ -->
+  <section id="hero">
+    <div class="overlay"></div>
+    <div class="nav">
+      <div class="nav-logo">
+        <div class="nav-logo-box"><span>紅</span></div>
+        <span class="nav-title">RED BRICK EATERY</span>
+      </div>
+      <span class="nav-year">UGC 行銷企劃提案 · 2026</span>
+    </div>
+    <div class="hero-content">
+      <p class="section-label" style="color: #C9A84C;">BIG IDEA · 紅磚學園暨母親感謝祭 4/15 — 5/10</p>
+      <h1 class="display-heading">
+        紅磚學園<br>
+        <span class="accent">暨母親感謝祭</span>
+      </h1>
+      <div class="gold-rule" style="max-width: 320px;"></div>
+      <p class="hero-desc">
+        以「紅磚學園暨母親感謝祭」為第一波活動主軸，帶母親來用餐或懷孕中的準媽媽，
+        即可享三重獎勵：動物造型周邊 3 抽 1、平日限定卡皮巴拉泡澡組免費贈送，
+        以及用餐結束即送榮譽校友卡，通往 9 月週年慶 VVIP 特權。
+      </p>
+      <div class="hero-meta">
+        <div class="hero-meta-item">
+          <span class="label">活動名稱</span>
+          <span class="value">紅磚學園暨母親感謝祭</span>
+        </div>
+        <div class="hero-meta-item">
+          <span class="label">活動期間</span>
+          <span class="value">4/15 — 5/10</span>
+        </div>
+        <div class="hero-meta-item">
+          <span class="label">核心目標</span>
+          <span class="value">平日訂位轉換</span>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span>SCROLL</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       BRAND CONTEXT
+  ═══════════════════════════════════════ -->
+  <section id="brand">
+    <div class="container">
+      <div class="brand-layout">
+        <div class="fade-in">
+          <p class="section-label">品牌現況</p>
+          <h2 class="display-heading">
+            紅磚園邸的<br>
+            <span>天生優勢</span>
+          </h2>
+          <p class="brand-desc">
+            位於新北市樹林的老宅義式料理餐廳，以紅磚老屋改建的工業風空間為舞台，
+            水豚「小蕃薯」與狐獴「志明、春嬌」是最強的天然 UGC 引擎。
+            免門票的低門檻策略，讓每一位顧客都是潛在的口碑傳播者。
+          </p>
+        </div>
+        <div class="fade-in grid-2">
+          <div class="advantage-card card-hover">
+            <div class="icon">🏚️</div>
+            <h4>視覺差異化</h4>
+            <p>紅磚老宅 × 工業風 × 動物互動，天生高拍攝誘因</p>
+          </div>
+          <div class="advantage-card card-hover">
+            <div class="icon">🦦</div>
+            <h4>動物 IP</h4>
+            <p>水豚小蕃薯、狐獴志明春嬌，有名字有個性</p>
+          </div>
+          <div class="advantage-card card-hover">
+            <div class="icon">🎟️</div>
+            <h4>免門票策略</h4>
+            <p>只需低消即可互動，口碑傳播門檻極低</p>
+          </div>
+          <div class="advantage-card card-hover">
+            <div class="icon">🗺️</div>
+            <h4>秘境感</h4>
+            <p>藏在巷弄中，「發現感」本身就是 UGC 動機</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       BIG IDEA
+  ═══════════════════════════════════════ -->
+  <section id="bigidea">
+    <div class="container">
+      <div class="inner fade-in">
+        <p class="section-label">BIG IDEA</p>
+        <h2 class="display-heading">紅磚學園暨母親感謝祭</h2>
+        <div class="gold-rule"></div>
+        <p class="tagline">"讓每一次平日到訪，都成為值得分享的故事"</p>
+        <p class="bigidea-desc">
+          將水豚與狐獴擬人化為學長姐，以節慶情境為切入點，
+          邀請不同族群在平日來舉辦屬於自己的「動物同學會」。
+          每一次打卡，都是通往 9 月週年慶的入場券。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       5月活動
+  ═══════════════════════════════════════ -->
+  <section id="may">
+    <div class="container">
+      <div class="fade-in" style="margin-bottom: 3rem;">
+        <p class="section-label">4/15 — 5/10 · 第一波活動</p>
+        <div style="display: flex; align-items: flex-end; gap: 1rem; flex-wrap: wrap; margin: 0.5rem 0 0.25rem;">
+          <h2 class="display-heading">紅磚學園暨母親感謝祭</h2>
+          <span class="sub">Mother's Day Edition</span>
+        </div>
+        <div class="gold-rule" style="max-width: 360px;"></div>
+      </div>
+
+      <!-- 參與資格 -->
+      <div class="fade-in eligibility">
+        <div class="elig-left">
+          <p class="section-label" style="color: #C9A84C;">參與資格</p>
+          <p class="title">符合以下任一條件即可</p>
+        </div>
+        <div class="divider"></div>
+        <div class="elig-items">
+          <div class="elig-item">
+            <span class="emoji">👩‍👧</span>
+            <div>
+              <p class="elig-name">帶母親來用餐</p>
+              <p class="elig-desc">任何年齡的媽媽，帶著她來就算</p>
+            </div>
+          </div>
+          <div class="elig-item">
+            <span class="emoji">🤰</span>
+            <div>
+              <p class="elig-name">懷孕中的準媽媽</p>
+              <p class="elig-desc">出示懷孕確認證明（媽媽手冊等）</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 獎勵 + UGC -->
+      <div class="may-layout">
+        <div class="fade-in" style="display: flex; flex-direction: column; gap: 1.25rem;">
+          <div class="reward-card" style="background: #EDE4D6; border-left: 3px solid var(--brick);">
+            <p class="section-label reward-label">獎勵一 · 全期適用</p>
+            <h4>造型動物周邊 3 抽 1</h4>
+            <p>符合資格的顧客，用餐期間即可抽取限定動物造型周邊一件（水豚 / 狐獴 / 袋鼠款隨機）。抽到的瞬間本身就是 UGC 素材！</p>
+          </div>
+          <div class="reward-card" style="background: var(--dark-mid); border: 1px solid var(--gold);">
+            <p class="section-label reward-label" style="color: #E2C47A;">獎勵二 · 平日限定加碼</p>
+            <h4 style="color: var(--gold-light);">「特製—卡皮巴拉泡澡囉」免費贈送</h4>
+            <p style="color: var(--text-mid);">平日（一～五）來店的符合資格顧客，加碼贈送菜單人氣款「特製—卡皮巴拉泡澡囉」一杯（小朋友口味，小蕃薯造型鮮奶冰磚 + 珍珠粉圓，平日來才有的專屬驚喜）。</p>
+          </div>
+          <div class="reward-card" style="background: #EDE4D6; border-left: 3px solid var(--gold);">
+            <p class="section-label reward-label">獎勵三 · 用餐結束</p>
+            <h4>紅磚榮譽校友卡</h4>
+            <p>結帳時即送限量編號榮譽校友卡，9月週年慶回訪享三大 VVIP 特權，卡片設計本身就值得拍照發文二次傳播。</p>
+          </div>
+        </div>
+
+        <div class="fade-in" style="display: flex; flex-direction: column; gap: 1.5rem;">
+          <div class="ugc-card">
+            <p class="section-label" style="margin-bottom: 1rem;">UGC 任務</p>
+            <p style="color: var(--dark); line-height: 1.9; font-size: 0.95rem; margin-bottom: 0.5rem;">符合資格的顧客，拍下以下任一情境的短影音或照片，發布 IG Reels / Threads 並標記：</p>
+            <div class="tags">
+              <span class="tag">#紅磚學園祭</span>
+              <span class="tag">#紅磚媽咪放風日</span>
+              <span class="tag">@eatery_redbrick</span>
+            </div>
+            <div class="ugc-task-item">
+              <span class="icon">📸</span>
+              <div>
+                <p class="task-title">媽媽放鬆 × 小孩放電</p>
+                <p class="task-desc">媽媽優雅用餐、小孩被水豚狐獴吸走注意力的對比畫面，天生高完播率</p>
+              </div>
+            </div>
+            <div class="ugc-task-item">
+              <span class="icon">🤰</span>
+              <div>
+                <p class="task-title">孕肚 × 水豚合照</p>
+                <p class="task-desc">準媽媽與水豚小蕃薯的療癒合照，帶入「最棒的胎教行程」情境文案</p>
+              </div>
+            </div>
+            <div class="ugc-task-item">
+              <span class="icon">🎁</span>
+              <div>
+                <p class="task-title">抽獎瞬間 × 開箱周邊</p>
+                <p class="task-desc">現場抽到動物周邊的驚喜反應，或平日限定卡皮巴拉泡澡組的開箱影片</p>
+              </div>
+            </div>
+            <div class="ugc-task-item">
+              <span class="icon">🏅</span>
+              <div>
+                <p class="task-title">榮譽校友卡開箱</p>
+                <p class="task-desc">結帳拿到限量編號校友卡的儀式感，搭配 9 月週年慶特權說明</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="ugc-card">
+            <p class="section-label" style="margin-bottom: 1rem;">KOC 短影音切角</p>
+            <div class="koc-item">
+              <span class="koc-num">1</span>
+              <p class="koc-text">「平日帶媽媽來這，小孩被水豚電到不想走，媽媽終於能好好吃飯！」</p>
+            </div>
+            <div class="koc-item">
+              <span class="koc-num">2</span>
+              <p class="koc-text">「孕期最療癒的胎教行程，水豚君一直盯著我的肚子看 😍 還有平日限定的卡皮巴拉泡澡組！」</p>
+            </div>
+            <div class="koc-item">
+              <span class="koc-num">3</span>
+              <p class="koc-text">「抽到限量動物周邊的瞬間整個人尖叫，結帳還送榮譽校友卡超有儀式感」</p>
+            </div>
+            <div class="koc-item">
+              <span class="koc-num">4</span>
+              <p class="koc-text">主動帶入：動物區與用餐區分離、環境乾淨衛生，孕婦可安心前往</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       業主準備清單
+  ═══════════════════════════════════════ -->
+  <section id="checklist">
+    <div class="container">
+      <div class="fade-in" style="margin-bottom: 2.5rem;">
+        <p class="section-label">CHECKLIST</p>
+        <h2 class="display-heading">活動前，業主需要準備什麼？</h2>
+        <div class="gold-rule" style="max-width: 240px;"></div>
+      </div>
+      <div class="fade-in grid-3">
+        <div class="check-card">
+          <p class="section-label cat-label" style="color: #E2C47A;">🎪 活動物料與獎勵品</p>
+          <ul class="dot-list">
+            <li>限量動物造型周邊備貨（水豚 / 狐獴 / 袋鼠款，建議備足活動期間預估用量）</li>
+            <li>「特製—卡皮巴拉泡澡囉」平日贈送數量確認（建議平日每日備足常客數的 30%）</li>
+            <li>榮譽校友卡印制（限量編號設計，建議先印 300 張）</li>
+          </ul>
+        </div>
+        <div class="check-card">
+          <p class="section-label cat-label" style="color: #C4B49A;">📱 社群與店內備料</p>
+          <ul class="dot-list">
+            <li>店內活動說明立牌 / 桌卡（清楚說明參與資格、拍照標記方式、獎勵內容）</li>
+            <li>IG / Threads 官方帳號預先發布活動預告貼文（建議上線前 1 週）</li>
+            <li>訂位頁面加入活動說明文字，方便顧客訂位前就知道活動內容</li>
+          </ul>
+        </div>
+        <div class="check-card">
+          <p class="section-label cat-label" style="color: #A89080;">👥 KOC 協作準備</p>
+          <ul class="dot-list">
+            <li>確認 3–5 位美食部落格 / IG KOC 名單，優先選擇有媽媽 / 懷孕經驗的創作者</li>
+            <li>KOC 體驗日安排（建議安排在 4/1–4/10 前完成拍攝）</li>
+            <li>提供 KOC Brief：必帶資訊、禁止事項、CTA 規範</li>
+          </ul>
+        </div>
+        <div class="check-card">
+          <p class="section-label cat-label" style="color: #C4A870;">📊 廣告投放設定</p>
+          <ul class="dot-list">
+            <li>確認 IG / Facebook 廣告帳號權限與預算分配（平日訂位導流為主要目標）</li>
+            <li>KOC Reels 上線後申請 Spark Ads 合作廣告權限（需提前與 KOC 確認）</li>
+            <li>設定再行銷受眾：針對點過連結但未完成訂位的用戶追蹤投放</li>
+          </ul>
+        </div>
+        <div class="check-card">
+          <p class="section-label cat-label" style="color: #9A8870;">🏪 門市執行流程</p>
+          <ul class="dot-list">
+            <li>訓練外場工作人員：資格確認方式、獎勵發放流程、打卡確認步驟</li>
+            <li>準備抽獎道具（抽籤 / 卡片架），確保抽獎過程具備視覺吸引力，鼓勵顧客自發拍攝</li>
+            <li>每週盤點周邊備貨量，防止活動中途斷貨</li>
+          </ul>
+        </div>
+      </div>
+      <div class="fade-in warning-box">
+        <span class="warn-icon">⚠️</span>
+        <div>
+          <p class="warn-title">重要前置作業：KOC 體驗日建議安排在 4/1–4/10</p>
+          <p class="warn-desc">KOC 影片需要後製時間，建議最晚在 4/10 前完成拍攝，才能確保 4/15 活動上線時影片已發布。廣告投放建議在 KOC 影片上線後再啟動，以 UGC 內容為素材提升轉換效益。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       6月活動
+  ═══════════════════════════════════════ -->
+  <section id="june">
+    <div class="container">
+      <div class="fade-in" style="margin-bottom: 3rem;">
+        <p class="section-label">5/20 — 6/30 · 第二波活動</p>
+        <div style="display: flex; align-items: flex-end; gap: 1rem; flex-wrap: wrap; margin: 0.5rem 0 0.25rem;">
+          <h2 class="display-heading">青春動物同學會</h2>
+          <span class="sub">Graduation Season</span>
+        </div>
+        <div class="gold-rule" style="max-width: 360px;"></div>
+      </div>
+
+      <div class="june-layout">
+        <div class="fade-in info-card">
+          <p class="section-label" style="margin-bottom: 0.75rem;">目標客群</p>
+          <ul>
+            <li>🎓 應屆畢業生</li>
+            <li>👫 學生聚餐族群</li>
+            <li>💼 想回味青春的年輕上班族</li>
+          </ul>
+          <div class="gold-rule"></div>
+          <p class="section-label" style="margin-bottom: 0.75rem;">情境設定</p>
+          <p>畢業後的第一頓大餐，來找水豚小蕃薯、狐獴志明春嬌開同學會，創造超高反差萌與青春回憶。同樣可領取榮譽校友卡，通往 9 月週年慶 VVIP 特權。</p>
+        </div>
+
+        <div class="fade-in" style="display: flex; flex-direction: column; gap: 1.5rem;">
+          <div class="ugc-card">
+            <p class="section-label" style="margin-bottom: 1rem;">UGC 任務</p>
+            <p style="color: var(--dark); line-height: 1.9; font-size: 0.95rem; margin-bottom: 0.5rem;">平日來店舉辦畢業聚餐或朋友聚會（不限穿著，降低門檻），拍下與動物的青春合照，發布 IG Reels / Threads 並標記：</p>
+            <div class="tags">
+              <span class="tag">#紅磚學園祭</span>
+              <span class="tag">#紅磚青春同學會</span>
+              <span class="tag">@eatery_redbrick</span>
+            </div>
+          </div>
+          <div class="ugc-card">
+            <p class="section-label" style="margin-bottom: 1rem;">KOC 短影音切角</p>
+            <div class="koc-item">
+              <span class="koc-num">1</span>
+              <p class="koc-text">「畢業聚餐最強提案，平日來完全包場拍爆」</p>
+            </div>
+            <div class="koc-item">
+              <span class="koc-num">2</span>
+              <p class="koc-text">「帶閨蜜來找水豚開同學會，療癒度滿分」</p>
+            </div>
+            <div class="koc-item">
+              <span class="koc-num">3</span>
+              <p class="koc-text">「平日去才是正確答案，不用人擠人獨佔動物」</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       雙重獎勵機制
+  ═══════════════════════════════════════ -->
+  <section id="rewards">
+    <div class="container">
+      <div class="fade-in" style="text-align: center; margin-bottom: 1rem;">
+        <p class="section-label">UGC 誘因設計</p>
+        <h2 class="display-heading">雙重獎勵機制</h2>
+      </div>
+      <p class="rewards-sub">5-6月通用 · 從打卡到週年慶的完整旅程設計</p>
+      <div class="fade-in grid-2" style="max-width: 800px; margin: 0 auto;">
+        <div class="reward-box card-hover">
+          <div class="icon-box">🎁</div>
+          <p class="section-label">第一重</p>
+          <h3>平日打卡禮</h3>
+          <p>完成 UGC 任務並出示畫面，現場享有：<br><strong>造型動物周邊 3 抽 1</strong>（全期適用）<br>平日限定加碼：<strong>「特製—卡皮巴拉泡澡囉」免費贈送</strong></p>
+          <p class="purpose">目的：刺激平日訂位，快速累積 UGC 聲量</p>
+        </div>
+        <div class="reward-box highlight card-hover">
+          <div class="icon-box">🏅</div>
+          <p class="section-label" style="color: #E2C47A;">第二重</p>
+          <h3>9月週年慶 VVIP</h3>
+          <p>完成第一重任務後，結帳時領取<br><strong>「紅磚榮譽校友卡」</strong>（限量編號）<br>9月週年慶回訪享專屬特權</p>
+          <p class="purpose">目的：建立長尾回訪機制，為 9 月蓄水</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       榮譽校友卡
+  ═══════════════════════════════════════ -->
+  <section id="card-section">
+    <div class="container">
+      <div class="fade-in" style="text-align: center; margin-bottom: 1rem;">
+        <p class="section-label">實體道具設計</p>
+        <h2 class="display-heading">紅磚榮譽校友卡</h2>
+      </div>
+      <p class="card-sub">設計成本身就值得拍照分享的收藏品，讓卡片成為二次傳播的 UGC 素材</p>
+
+      <div class="card-layout fade-in">
+        <div>
+          <img class="card-img" src="https://d2xsxph8kpxj0f.cloudfront.net/310519663384946978/H6Geg6JnoRrB7ZyjtnRUvZ/redbrick_alumni_card_front_8ff91364.png" alt="榮譽校友卡正面" />
+          <p class="card-caption">正面 · 水豚 × 狐獴插畫 + 限量編號</p>
+        </div>
+        <div>
+          <img class="card-img" src="https://d2xsxph8kpxj0f.cloudfront.net/310519663384946978/H6Geg6JnoRrB7ZyjtnRUvZ/redbrick_alumni_card_back_350da649.png" alt="榮譽校友卡背面" />
+          <p class="card-caption">背面 · 週年慶三大特權 + RBE 蠟封印章</p>
+          <div class="privilege-box">
+            <p class="section-label priv-title" style="color: #E2C47A;">9月週年慶三大 VVIP 特權</p>
+            <ul class="privilege-list">
+              <li><span>🍽️</span> 雙人套餐 5 折優惠</li>
+              <li><span>🎁</span> 限量動物周邊抽獎資格</li>
+              <li><span>📷</span> 與動物互動拍立得照片乙張</li>
+            </ul>
+            <div class="lottery-section">
+              <p class="section-label" style="color: #C9A84C; font-size: 0.6rem;">抽獎機制選項（請業主自行確認）</p>
+              <div class="lottery-option">
+                <p class="opt-label">A 現場抽籤制</p>
+                <p class="opt-desc">9月回訪出示校友卡，現場抽一次限量周邊。儀式感強，抽到的瞬間就是 UGC 素材。需備貨：抽籤箱 + 周邊實體（50–100 件）</p>
+              </div>
+              <div class="recommend-box">
+                <p class="rec-title">建議方案：A 現場抽籤制</p>
+                <p class="rec-desc">9月回訪出示校友卡，現場抽一次限量周邊。抽到的瞬間就是 UGC 素材，儀式感最強。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card-features fade-in">
+        <div class="feature-item">
+          <div class="f-icon">🎨</div>
+          <h4>收藏感設計</h4>
+          <p>水豚狐獴插畫 + 磚紅金色配色，放在桌上就想拍</p>
+        </div>
+        <div class="feature-item">
+          <div class="f-icon">🔢</div>
+          <h4>限量編號</h4>
+          <p>No.0001 起跳，製造稀缺感與身份認同</p>
+        </div>
+        <div class="feature-item">
+          <div class="f-icon">📅</div>
+          <h4>週年慶特權</h4>
+          <p>雙人套餐 5 折 / 限量周邊抽獎資格 / 與動物互動拍立得照片乙張</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       行銷策略
+  ═══════════════════════════════════════ -->
+  <section id="marketing">
+    <div class="container">
+      <div class="fade-in" style="margin-bottom: 2.5rem;">
+        <p class="section-label">執行策略</p>
+        <h2 class="display-heading">四管齊下的行銷操作</h2>
+        <div class="gold-rule" style="max-width: 200px;"></div>
+      </div>
+      <div class="fade-in grid-2">
+        <div class="mkt-card card-hover">
+          <p class="num">01</p>
+          <h3>KOC 短影音</h3>
+          <span class="platform" style="background: var(--brick);">IG Reels</span>
+          <ul class="bullet-list">
+            <li>精選 5-10 位雙北美食部落客（粉絲 1-5 萬、互動率優先）</li>
+            <li>5月：親子/孕婦 KOC，主打療癒放電情境</li>
+            <li>6月：美食/生活風格 KOC，主打畢業聚餐情境</li>
+            <li>影片結尾必須置入 inline 訂位連結與平日打卡禮資訊</li>
+          </ul>
+        </div>
+        <div class="mkt-card card-hover">
+          <p class="num">02</p>
+          <h3>論壇話題操作</h3>
+          <span class="platform" style="background: var(--dark-mid);">Threads 脆</span>
+          <ul class="bullet-list">
+            <li>5月：素人媽媽取暖文 → 留言帶出紅磚園邸</li>
+            <li>6月：畢業聚餐驚喜文 → 平日包場體驗分享</li>
+            <li>官方帳號以狐獴志明口吻幽默互動，帶入訂位連結</li>
+            <li>利用 Threads 演算法特性創造自然討論與快速導流</li>
+          </ul>
+        </div>
+        <div class="mkt-card card-hover">
+          <p class="num">03</p>
+          <h3>廣告投放</h3>
+          <span class="platform" style="background: var(--brick-mid);">Meta Ads</span>
+          <ul class="bullet-list">
+            <li>素材：取得 KOC 授權，UGC 風格 Spark Ads 降低廣告感</li>
+            <li>5月受眾：25-40 歲女性，育兒 / 母嬰 / 懷孕興趣標籤</li>
+            <li>6月受眾：18-30 歲男女，大學 / 聚餐 / 打卡景點標籤</li>
+            <li>優化目標：點擊連結 + 完成 inline 訂位轉換</li>
+          </ul>
+        </div>
+        <div class="mkt-card card-hover">
+          <p class="num">04</p>
+          <h3>再行銷追蹤</h3>
+          <span class="platform" style="background: var(--dark-light);">Retargeting</span>
+          <ul class="bullet-list">
+            <li>針對點擊廣告但未完成訂位的受眾投放提醒廣告</li>
+            <li>文案強調「平日打卡禮只到月底」製造急迫感</li>
+            <li>搭配限量校友卡的稀缺性訴求提升轉換意願</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       Threads 腳本
+  ═══════════════════════════════════════ -->
+  <section id="threads">
+    <div class="container">
+      <div class="fade-in" style="margin-bottom: 2.5rem;">
+        <p class="section-label">THREADS 脆 · 話題腳本範例</p>
+        <h2 class="display-heading">論壇話題操作示意</h2>
+        <div class="gold-rule" style="max-width: 200px;"></div>
+        <p class="threads-desc">以「素人自發文」語氣操作，避免廣告感，利用 Threads 演算法特性創造自然討論與導流</p>
+      </div>
+
+      <div class="threads-layout fade-in">
+        <!-- 5月腳本 -->
+        <div>
+          <div class="month-badge" style="background: var(--brick);">
+            <span>5月 · 母親感謝祭</span>
+          </div>
+          <div class="post-card">
+            <div class="post-header">
+              <span class="post-avatar">👩</span>
+              <div>
+                <p class="post-name">@普通姐姐的日常</p>
+                <p class="post-type">話題引爆文</p>
+              </div>
+            </div>
+            <p class="post-content">老實說帶小孩出門吃飯最大的問題就是她不安靜，但上週去了一間有水豚和狐獴的義式餐廳，她自己就被長點了整頓吸引住……我終於可以好好吃頓飯了😭 平日去人少超適合帶小孩，大推！</p>
+            <div class="post-tags">
+              <span class="tag">#紅磚學園祭</span>
+              <span class="tag">#紅磚媽咪放風日</span>
+            </div>
+            <p class="post-note">引發共鳴後，留言帶入訂位連結</p>
+          </div>
+          <div class="post-card">
+            <div class="post-header">
+              <span class="post-avatar">🤰</span>
+              <div>
+                <p class="post-name">@懷孕中的我超幸達</p>
+                <p class="post-type">孕婦胎教文</p>
+              </div>
+            </div>
+            <p class="post-content">有人說懷孕不能接近動物？我特地問過店家，動物區與用餐區完全分離、環境乾淨衛生，隔著玻璃看狐獴超療癒❤️ 小蕃薯一直盯著我的肚子看，不知道在想什麼😂 平日限定還送卡皮巴拉泡澡囉，孕期最好的胎教行程了吧！</p>
+            <div class="post-tags">
+              <span class="tag">#紅磚學園祭</span>
+              <span class="tag">#孕期胎教行程</span>
+            </div>
+            <p class="post-note">官方帳號以狐獴志明口吻回覆，帶入訂位連結</p>
+          </div>
+        </div>
+
+        <!-- 6月腳本 -->
+        <div>
+          <div class="month-badge" style="background: var(--dark-mid);">
+            <span>6月 · 青春動物同學會</span>
+          </div>
+          <div class="post-card">
+            <div class="post-header">
+              <span class="post-avatar">🎓</span>
+              <div>
+                <p class="post-name">@初出社會的小小</p>
+                <p class="post-type">🔥 爆文腳本</p>
+              </div>
+            </div>
+            <div class="photo-placeholder">
+              <div class="photo-box">
+                <span class="p-icon">🦦</span>
+                <span class="p-label">狐獴影片<br>示意圖</span>
+              </div>
+              <div class="photo-box">
+                <span class="p-icon">🎴</span>
+                <span class="p-label">校友卡特寫<br>示意圖</span>
+              </div>
+            </div>
+            <p class="post-content">你的畢業聚餐 vs 我的畢業聚餐
+
+你的：結帳拿發票
+我的：結帳拿到「榮譽校友卡」，店家說「恭喜畢業」，限量 100 張
+
+好啊我的畢業聚餐比較有趣😂
+你們畢業聚餐去哪？</p>
+            <div class="post-tags">
+              <span class="tag">#紅磚學園祭</span>
+              <span class="tag">#紅磚青春同學會</span>
+              <span class="tag">#畢業聚餐去哪</span>
+            </div>
+            <p class="post-note">引發討論後，店家帳號以「小蕃薯要跟你們開同學會」回覆，附上狐獴影片與校友卡特寫，帶入訂位連結</p>
+          </div>
+          <div class="post-card">
+            <div class="post-header">
+              <span class="post-avatar">👫</span>
+              <div>
+                <p class="post-name">@小小與我的日常</p>
+                <p class="post-type">反差萌話題文</p>
+              </div>
+            </div>
+            <p class="post-content">畢業聚餐建議：不要去什麼高級餐廳了，帶閨蜜去找水豚開同學會才是正確答案好嗎😂 平日去人超少，狐獴全程陸續陳列在旁邊，我們小團體幾乎包場了吧🦆 這種畢業聚餐才有小小的味道！</p>
+            <div class="post-tags">
+              <span class="tag">#紅磚學園祭</span>
+              <span class="tag">#紅磚青春同學會</span>
+            </div>
+            <p class="post-note">平日去才是正確答案的反差萌語氣，最容易引發轉發與討論</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="fade-in principle-box">
+        <span class="p-icon">📌</span>
+        <div>
+          <p class="p-title">Threads 操作原則</p>
+          <ul class="dot-list">
+            <li>素人語氣為主，避免廣告感詞彙（不寫「強烈推薦」、「超好吃」等詞）</li>
+            <li>引發討論後，店家帳號以狐獴志明口吻自然加入討論，不直接推銷</li>
+            <li>每篇腳本結尾放訂位連結，以「這間店平日去才有」強調平日訂位誘因</li>
+            <li>利用 Threads 演算法特性：第一則腳本發布後 2-4 小時內密集互動，加速擴散</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       Timeline
+  ═══════════════════════════════════════ -->
+  <section id="timeline">
+    <div class="container">
+      <div class="fade-in" style="text-align: center; margin-bottom: 1rem;">
+        <p class="section-label">執行時程</p>
+        <h2 class="display-heading">Timeline</h2>
+      </div>
+      <div class="tl-wrap fade-in">
+        <div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-dot">
+              <span class="tl-month">4月</span>
+              <span class="tl-sub">上中旬</span>
+            </div>
+            <div class="tl-line"></div>
+          </div>
+          <div class="tl-content">
+            <h4>籌備期</h4>
+            <ul class="dot-list">
+              <li>確認活動機制與平日打卡禮品項</li>
+              <li>設計榮譽校友卡（含限量編號系統）</li>
+              <li>聯繫並確認 5月、6月 KOC 合作名單</li>
+              <li>製作宣傳素材與 KOC Brief 文件</li>
+            </ul>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-dot">
+              <span class="tl-month">4月</span>
+              <span class="tl-sub">下旬</span>
+            </div>
+            <div class="tl-line"></div>
+          </div>
+          <div class="tl-content">
+            <h4>暖場期</h4>
+            <ul class="dot-list">
+              <li>5月親子/孕婦 KOC 前往體驗拍攝</li>
+              <li>官方社群發布 5月活動預告</li>
+              <li>6月生活 KOC 前往體驗拍攝</li>
+            </ul>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-dot">
+              <span class="tl-month">5月</span>
+              <span class="tl-sub">全月</span>
+            </div>
+            <div class="tl-line"></div>
+          </div>
+          <div class="tl-content">
+            <h4>媽咪放風日</h4>
+            <ul class="dot-list">
+              <li>親子 KOC Reels 上線</li>
+              <li>廣告投放啟動（親子/孕婦受眾）</li>
+              <li>Threads 媽媽話題操作</li>
+              <li>門市執行 UGC 打卡活動與校友卡發放</li>
+            </ul>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-dot">
+              <span class="tl-month">6月</span>
+              <span class="tl-sub">全月</span>
+            </div>
+            <div class="tl-line"></div>
+          </div>
+          <div class="tl-content">
+            <h4>青春同學會</h4>
+            <ul class="dot-list">
+              <li>生活 KOC Reels 上線</li>
+              <li>廣告投放啟動（含再行銷）</li>
+              <li>Threads 畢業聚餐話題操作</li>
+              <li>持續門市執行 UGC 活動</li>
+            </ul>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-dot highlight">
+              <span class="tl-month">7月</span>
+              <span class="tl-sub">初</span>
+            </div>
+          </div>
+          <div class="tl-content">
+            <h4>覆盤 → 9月鋪陳</h4>
+            <ul class="dot-list">
+              <li>活動成效覆盤分析</li>
+              <li>盤點榮譽校友卡發放數量</li>
+              <li>開始規劃 9月週年慶具體回饋方案</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════ -->
+  <footer>
+    <div class="footer-logo"><span>紅</span></div>
+    <p class="footer-brand">RED BRICK EATERY</p>
+    <p class="footer-sub">紅磚學園祭 · 4-6月 UGC 行銷企劃提案 · 2026</p>
+    <div class="gold-rule"></div>
+    <p class="footer-addr">新北市樹林區太平路247巷9號 · @eatery_redbrick</p>
+  </footer>
+
+  <script>
+    // Fade-in on scroll
+    const observer = new IntersectionObserver(
+      (entries) => entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); }),
+      { threshold: 0.1 }
+    );
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
